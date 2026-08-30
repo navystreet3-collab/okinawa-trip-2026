@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>2026年10月 沖縄家族旅行｜旅程</title>
+<style>
+  :root{
+    --ink:#132238;
+    --muted:#66788a;
+    --line:#dbe5ee;
+    --paper:#ffffff;
+    --bg:#f2f7fa;
+    --brand:#0f657b;
+    --brand2:#218492;
+    --meal:#fff5e9;
+    --meal-border:#eeb46c;
+    --activity:#eaf8f6;
+    --activity-border:#58b8ae;
+    --water:#edf6ff;
+    --water-border:#73aade;
+    --change:#f5f0ff;
+    --change-border:#a58add;
+    --move:#f2f5f8;
+    --move-border:#9cabb9;
+    --free:#f8fafc;
+    --free-border:#cbd5e1;
+    --note:#fff9df;
+    --note-border:#e4c357;
+    --badge-advance:#155e75;
+    --badge-checkin:#6d3fa0;
+    --badge-day:#0f766e;
+    --booked:#176b47;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",sans-serif;
+    font-size:16px;
+    line-height:1.55;
+  }
+  .page{max-width:860px;margin:0 auto;padding:22px 14px 48px}
+  header{
+    background:linear-gradient(135deg,var(--brand),var(--brand2));
+    color:white;
+    border-radius:19px;
+    padding:22px 20px;
+    box-shadow:0 8px 24px rgba(15,95,121,.17);
+    margin-bottom:14px;
+  }
+  header h1{font-size:23px;line-height:1.35;margin:0 0 8px;font-weight:850;letter-spacing:.01em}
+  header .meta{font-size:14px;opacity:.94;display:flex;flex-wrap:wrap;gap:5px 14px}
+
+  .legend{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:11px 13px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 10px;
+    align-items:center;
+    margin-bottom:15px;
+    box-shadow:0 3px 12px rgba(31,50,74,.05);
+  }
+  .legend-title{font-size:13px;font-weight:800;color:var(--muted);margin-right:2px}
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    border-radius:999px;
+    padding:3px 8px;
+    font-size:11.5px;
+    font-weight:800;
+    line-height:1.35;
+    white-space:nowrap;
+    border:1px solid currentColor;
+    background:white;
+    vertical-align:middle;
+  }
+  .badge.advance{color:var(--badge-advance)}
+  .badge.checkin{color:var(--badge-checkin)}
+  .badge.day{color:var(--badge-day)}
+  .booked{display:inline-block;color:var(--booked);font-weight:850;font-size:12px;margin-left:5px;white-space:nowrap}
+
+  .overview-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:12px;margin-bottom:18px}
+  .overview-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 5px 16px rgba(31,50,74,.06);
+  }
+  .overview-head{padding:11px 13px;font-size:15px;font-weight:850;background:#f8fbfd;border-bottom:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse;table-layout:fixed}
+  .meal-table th,.meal-table td{padding:8px 7px;border-bottom:1px solid #edf2f6;text-align:left;vertical-align:middle;font-size:12.5px}
+  .meal-table tr:last-child td{border-bottom:none}
+  .meal-table th{font-size:11.5px;color:#64748b;font-weight:800;background:#fbfdfe}
+  .meal-table th:first-child,.meal-table td:first-child{width:64px;font-weight:850;color:#334155}
+  .meal-table th:not(:first-child),.meal-table td:not(:first-child){text-align:center}
+  .meal-table .dash{color:#a0acb8}
+  .activity-list{padding:5px 12px 10px}
+  .activity-day{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid #edf2f6}
+  .activity-day:last-child{border-bottom:none}
+  .activity-date{font-size:12.5px;font-weight:850;color:#334155}
+  .activity-text{font-size:12.5px;color:#3f5265}
+  .optional-inline{color:#688097}
+
+  .day-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:18px;
+    overflow:hidden;
+    margin:0 0 18px;
+    box-shadow:0 6px 18px rgba(31,50,74,.07);
+  }
+  .day-head{
+    padding:14px 16px 13px;
+    background:#f8fbfd;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    flex-wrap:wrap;
+  }
+  .day-head .date{font-size:19px;font-weight:850;letter-spacing:.01em}
+  .day-head .theme{font-size:13px;color:var(--muted);font-weight:700}
+  .timeline{padding:8px 12px 12px}
+  .row{
+    display:grid;
+    grid-template-columns:72px minmax(0,1fr);
+    gap:10px;
+    position:relative;
+    padding:5px 0;
+  }
+  .row:not(:last-child)::after{
+    content:"";
+    position:absolute;
+    left:35px;
+    top:38px;
+    bottom:-6px;
+    width:1px;
+    background:#dbe4ee;
+  }
+  .time{
+    position:relative;
+    z-index:1;
+    text-align:center;
+    font-variant-numeric:tabular-nums;
+    font-weight:850;
+    font-size:13px;
+    color:#334155;
+    padding-top:10px;
+  }
+  .time::before{
+    content:"";
+    display:block;
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    background:#7b93a8;
+    margin:0 auto 5px;
+    box-shadow:0 0 0 4px white;
+  }
+  .item{
+    border:1px solid var(--free-border);
+    border-left-width:5px;
+    border-radius:12px;
+    padding:10px 11px 9px;
+    min-width:0;
+    background:var(--free);
+  }
+  .item.meal{background:var(--meal);border-color:var(--meal-border)}
+  .item.activity{background:var(--activity);border-color:var(--activity-border)}
+  .item.water{background:var(--water);border-color:var(--water-border)}
+  .item.change{background:var(--change);border-color:var(--change-border)}
+  .item.move{background:var(--move);border-color:var(--move-border)}
+  .item.note{background:var(--note);border-color:var(--note-border)}
+  .title{font-weight:850;font-size:15px;line-height:1.38;margin-bottom:2px}
+  .sub{font-size:13px;color:#475569;line-height:1.5}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+  .optional-box{margin-top:8px;border-top:1px dashed rgba(30,64,90,.25);padding-top:7px}
+  .optional-title{font-size:12.5px;font-weight:800;color:#486076;margin-bottom:4px}
+  .optional-list{display:flex;flex-wrap:wrap;gap:6px 8px}
+  .optional-chip{font-size:12.5px;font-weight:750;background:white;border:1px solid #b9ccd9;border-radius:999px;padding:4px 8px;white-space:nowrap}
+  .optional-chip .badge{margin-left:5px;font-size:10.5px;padding:2px 6px}
+  .alert{margin:7px 0 2px;padding:7px 9px;border-radius:9px;background:rgba(255,255,255,.72);border:1px solid rgba(173,126,0,.22);font-size:12.5px;color:#684f08;font-weight:650}
+  .source-note{font-size:11.5px;color:#64748b;background:white;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:4px}
+  .source-note a{color:#35677b;text-decoration:none;border-bottom:1px dotted #6e96a6}
+  .source-note strong{color:#475569}
+
+  @media (max-width:600px){
+    body{font-size:15px}
+    .page{padding:12px 9px 34px}
+    header{padding:18px 16px;border-radius:15px}
+    header h1{font-size:20px}
+    .legend{padding:10px 11px;gap:7px}
+    .overview-grid{grid-template-columns:1fr;gap:10px}
+    .overview-card{border-radius:14px}
+    .meal-table th,.meal-table td{font-size:11.8px;padding:7px 4px}
+    .meal-table th:first-child,.meal-table td:first-child{width:58px}
+    .activity-day{grid-template-columns:58px minmax(0,1fr)}
+    .day-card{border-radius:15px}
+    .day-head{padding:12px 13px}
+    .day-head .date{font-size:17px}
+    .timeline{padding:7px 8px 10px}
+    .row{grid-template-columns:58px minmax(0,1fr);gap:7px;padding:4px 0}
+    .row:not(:last-child)::after{left:28px;top:36px}
+    .time{font-size:12px;padding-top:9px}
+    .item{padding:9px 9px 8px}
+    .title{font-size:14.5px}
+    .sub{font-size:12.5px}
+    .badge{font-size:10.5px;padding:2px 6px}
+  }
+
+  @media print{
+    @page{size:A4;margin:10mm}
+    body{background:white;font-size:13.5px;line-height:1.43;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .page{max-width:none;padding:0}
+    header{box-shadow:none;border-radius:12px;padding:15px 16px;margin-bottom:8px}
+    header h1{font-size:19px}
+    .legend{box-shadow:none;margin-bottom:8px;padding:8px 10px}
+    .overview-grid{gap:8px;margin-bottom:9px;break-after:page;page-break-after:always}
+    .overview-card{box-shadow:none;border-radius:10px}
+    .overview-head{padding:8px 10px;font-size:13px}
+    .meal-table th,.meal-table td{font-size:10.8px;padding:6px 5px}
+    .activity-day{grid-template-columns:55px minmax(0,1fr);padding:6px 0}
+    .activity-date,.activity-text{font-size:10.8px}
+    .day-card{box-shadow:none;border-radius:12px;margin-bottom:0;break-after:page;page-break-after:always}
+    .day-card:last-of-type{break-after:auto;page-break-after:auto}
+    .day-head{padding:10px 12px}
+    .timeline{padding:5px 8px 7px}
+    .row{grid-template-columns:62px minmax(0,1fr);gap:8px;padding:3px 0;break-inside:avoid;page-break-inside:avoid}
+    .row:not(:last-child)::after{left:30px;top:32px}
+    .time{font-size:11.5px;padding-top:7px}
+    .item{padding:7px 9px 6px;border-radius:9px}
+    .title{font-size:13.3px}
+    .sub{font-size:11.5px}
+    .optional-box{margin-top:5px;padding-top:5px}
+    .optional-title,.optional-chip,.alert{font-size:10.8px}
+    .source-note{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <h1>2026年10月 沖縄家族旅行｜旅程</h1>
+  <div class="meta">
+    <span>10/22（木）〜10/25（日）・3泊4日</span>
+    <span>ルネッサンス リゾート オキナワ</span>
+    <span>大人5人＋子ども3人</span>
+  </div>
+</header>
+
+<div class="legend">
+  <span class="legend-title">予約表示</span>
+  <span class="badge advance">事前予約可能</span>
+  <span class="badge checkin">チェックイン時に予約</span>
+  <span class="badge day">当日予約</span>
+</div>
+
+<div class="overview-grid">
+  <section class="overview-card">
+    <div class="overview-head">4日間の食事</div>
+    <table class="meal-table" aria-label="4日間の食事一覧">
+      <thead><tr><th>日付</th><th>朝</th><th>昼</th><th>夜</th></tr></thead>
+      <tbody>
+        <tr><td>10/22</td><td class="dash">-</td><td class="dash">-</td><td>セイルフィッシュ</td></tr>
+        <tr><td>10/23</td><td>フォーシーズン</td><td>彩</td><td>コーラルシービュー</td></tr>
+        <tr><td>10/24</td><td>彩</td><td>チップトップ</td><td>フォーシーズン</td></tr>
+        <tr><td>10/25</td><td>未定</td><td class="dash">-</td><td class="dash">-</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="overview-card">
+    <div class="overview-head">4日間のアクティビティ</div>
+    <div class="activity-list">
+      <div class="activity-day"><div class="activity-date">10/22</div><div class="activity-text">なし（到着日）</div></div>
+      <div class="activity-day"><div class="activity-date">10/23</div><div class="activity-text">クマノミ号クルーズ／ドルフィンスプラッシュ／プール・海<br><span class="optional-inline">気が向いたら：ビッグマーブル／バナナボート／カヌー</span></div></div>
+      <div class="activity-day"><div class="activity-date">10/24</div><div class="activity-text">プール・海／ヨットサンセットセーリング<br><span class="optional-inline">気が向いたら：ビッグマーブル／バナナボート／カヌー</span></div></div>
+      <div class="activity-day"><div class="activity-date">10/25</div><div class="activity-text">なし（帰宅日）</div></div>
+    </div>
+  </section>
+</div>
+
+<section class="day-card">
+  <div class="day-head"><span class="date">10/22（木）</span><span class="theme">移動・チェックイン</span></div>
+  <div class="timeline">
+    <div class="row"><div class="time">10:30</div><div class="item move"><div class="title">伊丹空港 駐車場到着</div><div class="sub">南立体駐車場・2F予約エリア <span class="booked">予約済</span></div></div></div>
+    <div class="row"><div class="time">11:50</div><div class="item move"><div class="title">ANA765 伊丹発</div></div></div>
+    <div class="row"><div class="time">14:00</div><div class="item move"><div class="title">那覇空港着 → ホテル送迎</div><div class="sub">到着ゲートで出迎え／途中コンビニ立ち寄り予定 <span class="booked">予約済</span></div></div></div>
+    <div class="row"><div class="time">15:30〜<br>16:00</div><div class="item"><div class="title">ホテル到着・チェックイン</div><div class="sub">滞在中の固定アクティビティをアクティビティカウンターで予約</div><div class="tags"><span class="badge checkin">チェックイン時に予約</span></div></div></div>
+    <div class="row"><div class="time">16:00〜<br>17:10</div><div class="item"><div class="title">部屋で荷物整理・休憩</div></div></div>
+    <div class="row"><div class="time">17:30</div><div class="item meal"><div class="title">夕食｜セイルフィッシュ <span class="booked">予約済</span></div><div class="sub">ショータイムあり</div></div></div>
+  </div>
+</section>
+
+<section class="day-card">
+  <div class="day-head"><span class="date">10/23（金）</span><span class="theme">クマノミ号・ドルフィン＋プール</span></div>
+  <div class="timeline">
+    <div class="row"><div class="time">8:00</div><div class="item meal"><div class="title">朝食｜フォーシーズン</div><div class="sub">Teppanブレックファースト</div></div></div>
+    <div class="row"><div class="time">9:00頃〜</div><div class="item"><div class="title">自由時間</div><div class="sub">ホテル内散策など。まだ水着には着替えない</div></div></div>
+    <div class="row"><div class="time">10:30〜<br>11:10</div><div class="item activity"><div class="title">クマノミ号クルーズ｜全員参加予定</div><div class="tags"><span class="badge checkin">チェックイン時に予約</span></div></div></div>
+    <div class="row"><div class="time">12:00</div><div class="item meal"><div class="title">昼食｜彩</div><div class="sub">Club Savvy「うとぅいむちランチ」候補</div><div class="tags"><span class="badge advance">事前予約可能</span></div></div></div>
+    <div class="row"><div class="time">13:00〜<br>13:30</div><div class="item change"><div class="title">水着へ着替え</div></div></div>
+    <div class="row"><div class="time">13:30頃〜</div><div class="item water"><div class="title">プール・海</div><div class="optional-box"><div class="optional-title">気が向いたら参加する候補</div><div class="optional-list"><span class="optional-chip">ビッグマーブル <span class="badge day">当日予約</span></span><span class="optional-chip">バナナボート <span class="badge day">当日予約</span></span><span class="optional-chip">カヌー <span class="badge day">当日予約</span></span></div></div></div></div>
+    <div class="row"><div class="time">16:00〜<br>16:30</div><div class="item activity"><div class="title">ドルフィンスプラッシュ｜全員参加予定</div><div class="tags"><span class="badge checkin">チェックイン時に予約</span></div></div></div>
+    <div class="row"><div class="time">16:30〜<br>17:30</div><div class="item change"><div class="title">水遊び終了 → シャワー・洋服へ着替え</div></div></div>
+    <div class="row"><div class="time">17:30〜<br>18:15</div><div class="item"><div class="title">部屋で休憩</div></div></div>
+    <div class="row"><div class="time">18:30</div><div class="item meal"><div class="title">夕食｜コーラルシービュー <span class="booked">予約済</span></div></div></div>
+  </div>
+</section>
+
+<section class="day-card">
+  <div class="day-head"><span class="date">10/24（土）</span><span class="theme">プール・海＋サンセットセーリング</span></div>
+  <div class="timeline">
+    <div class="row"><div class="time">7:00</div><div class="item meal"><div class="title">朝食｜彩 Premium和朝食</div><div class="sub">1日40食限定・先着順</div></div></div>
+    <div class="row"><div class="time">8:00〜<br>8:30</div><div class="item change"><div class="title">水着へ着替え</div></div></div>
+    <div class="row"><div class="time">8:30〜<br>11:30</div><div class="item water"><div class="title">プール・海</div><div class="optional-box"><div class="optional-title">気が向いたら参加する候補</div><div class="optional-list"><span class="optional-chip">ビッグマーブル <span class="badge day">当日予約</span></span><span class="optional-chip">バナナボート <span class="badge day">当日予約</span></span><span class="optional-chip">カヌー <span class="badge day">当日予約</span></span></div></div></div></div>
+    <div class="row"><div class="time">11:45頃</div><div class="item meal"><div class="title">昼食｜チップトップ</div><div class="sub">水着のまま利用</div></div></div>
+    <div class="row"><div class="time">12:30〜<br>15:30</div><div class="item water"><div class="title">プール・海・自由時間</div><div class="sub">午前に実施しなかったビッグマーブル／バナナボート／カヌーも候補</div></div></div>
+    <div class="row"><div class="time">15:30〜<br>16:30</div><div class="item change"><div class="title">水遊び終了 → シャワー・洋服へ着替え</div><div class="sub">この時点でフォーシーズンへ行ける服装にする</div></div></div>
+    <div class="row"><div class="time">夕方</div><div class="item activity"><div class="title">ヨットサンセットセーリング｜全員参加予定</div><div class="sub">集合・出航時刻は未定／18:30までに帰港予定／フォーシーズンへ行ける洋服で参加</div><div class="tags"><span class="badge checkin">チェックイン時に予約</span></div><div class="alert">参考：10/24の恩納村の日没は17:52頃。帰港後はそのままフォーシーズンへ。18:30の夕食に間に合うかホテルへ再確認。</div></div></div>
+    <div class="row"><div class="time">18:30</div><div class="item meal"><div class="title">夕食｜フォーシーズン <span class="booked">予約済</span></div></div></div>
+  </div>
+</section>
+
+<section class="day-card">
+  <div class="day-head"><span class="date">10/25（日）</span><span class="theme">帰宅日</span></div>
+  <div class="timeline">
+    <div class="row"><div class="time">朝</div><div class="item meal"><div class="title">朝食｜未定</div><div class="sub">当日の希望・混雑状況・子どもの様子で決定</div></div></div>
+    <div class="row"><div class="time">8:00頃〜</div><div class="item"><div class="title">出発準備</div></div></div>
+    <div class="row"><div class="time">9:10頃</div><div class="item move"><div class="title">ホテル発｜空港リムジンバス</div><div class="sub"><span class="booked">予約済</span>　※時刻は旅行前に確認</div></div></div>
+    <div class="row"><div class="time">10:30頃</div><div class="item move"><div class="title">那覇空港着</div></div></div>
+    <div class="row"><div class="time">12:45</div><div class="item move"><div class="title">ANA764 那覇発</div></div></div>
+    <div class="row"><div class="time">14:10</div><div class="item move"><div class="title">伊丹着</div></div></div>
+  </div>
+</section>
+
+<div class="source-note">
+  <strong>予約表示の確認：</strong> 2026年10月以降のレストランは、朝食・ロビーラウンジ・チップトップ・フォーシーズンバーを除き事前予約可能。彩の公式ページにもWeb事前予約の案内あり。アクティビティは原則チェックイン後に先着順で予約し、ビッグマーブル・バナナボート・カヌーは公式一覧で「当日予約」と明記。<br>
+  <strong>日没：</strong> 2026/10/24 恩納村 17:52（Timeanddate）。<br>
+  確認日：2026/08/30　
+  <a href="https://renaissance-okinawa.com/blogs/news/2026-10-restaurant-reservation">レストラン予約案内</a> ・
+  <a href="https://renaissance-okinawa.com/pages/restaurants-irodori">彩</a> ・
+  <a href="https://renaissance-okinawa.com/pages/activity-information-list">アクティビティ予約案内</a> ・
+  <a href="https://renaissance-okinawa.com/collections/activity">アクティビティ一覧</a> ・
+  <a href="https://www.timeanddate.com/sun/%401854037?month=10">恩納村 日の出・日没</a>
+</div>
+</div>
+</body>
+</html>
